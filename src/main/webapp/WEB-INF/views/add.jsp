@@ -1,5 +1,6 @@
 <%@ page language="java" contentType="text/html; charset=UTF-8"
 	pageEncoding="UTF-8"%>
+<%@ taglib prefix="c"   uri="http://java.sun.com/jsp/jstl/core" %>
 
 <!DOCTYPE html>
 <html>
@@ -117,11 +118,13 @@ input[type="submit"]:hover {
 		<form action="" method="post">
 
 			<label>Name :</label> <input type="text" name="name"
-				placeholder="Enter employee name" required> <label>Date
-				of Birth :</label> <input type="date" name="dob" required> <label>Position
-				:</label> <input type="text" name="position"
+				placeholder="Enter employee name" required> <label>
+				Date of Birth :</label> <input type="date" name="dob" required> <label>
+				
+				Position:</label> <input type="text" name="position"
 				placeholder="Enter employee position" required> 
-			Department: <select name="departmentId" required>
+			
+				Department: <select name="departmentId" required>
 				<option value="">-- Select Department --</option>
 
 				<c:forEach var="dep" items="${departments}">

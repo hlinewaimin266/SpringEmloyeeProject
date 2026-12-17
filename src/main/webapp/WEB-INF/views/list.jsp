@@ -157,12 +157,11 @@ td a:last-child:hover {
 				<td>${emp.position}</td>
 				<td>${emp.department}</td>
 				<td><a
-					href="${pageContext.request.contextPath}/ListServlet?id=${emp.id}">Edit</a>
-					
+					href="${pageContext.request.contextPath}/employees/add">Add</a>
 				<td><a
-					href="${pageContext.request.contextPath}/EditServlet?id=${emp.id}">Edit</a>
+					href="${pageContext.request.contextPath}/employees/edit?id=${emp.id}">Edit</a>
 					<a
-					href="${pageContext.request.contextPath}/DeleteServlet?id=${emp.id}">Delete</a>
+					href="${pageContext.request.contextPath}/employees/delete?id=${emp.id}">Delete</a>
 				</td>
 			</tr>
 		</c:forEach>
